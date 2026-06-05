@@ -1,0 +1,9 @@
+{
+  "name": "INI Farms Trade Fair CRM",
+  "short_name": "INI CRM",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F7F2",
+  "theme_color": "#1A3C2E",
+  "icons": []
+}
